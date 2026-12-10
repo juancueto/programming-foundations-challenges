@@ -1,0 +1,101 @@
+level,question,A,B,C,D,answer
+1,What is the capital of France?,Berlin,Paris,Rome,Madrid,B
+1,How many days are in a week?,Five,Six,Seven,Eight,C
+1,Which planet is known as the Red Planet?,Venus,Mars,Jupiter,Neptune,B
+1,What colour do you get by mixing blue and yellow paint?,Purple,Orange,Green,Red,C
+1,How many legs does a spider have?,Six,Eight,Ten,Twelve,B
+1,Which animal is known for its long neck?,Zebra,Giraffe,Hippo,Rhino,B
+1,What is the opposite of north?,East,West,South,Up,C
+1,Which instrument has black and white keys?,Drum,Flute,Piano,Violin,C
+1,What is frozen water called?,Steam,Ice,Fog,Snowflake,B
+1,How many minutes are in an hour?,30,45,60,90,C
+2,What is the capital of Australia?,Sydney,Canberra,Melbourne,Perth,B
+2,Which gas do humans need to breathe?,Helium,Oxygen,Neon,Argon,B
+2,Who wrote Romeo and Juliet?,Dickens,Shakespeare,Austen,Orwell,B
+2,What is the chemical symbol for gold?,Ag,Au,Fe,Cu,B
+2,Which ocean is the largest?,Atlantic,Indian,Arctic,Pacific,D
+2,What is the currency of Japan?,Won,Yuan,Yen,Rupee,C
+2,How many sides does a hexagon have?,Five,Six,Seven,Eight,B
+2,What is the tallest land animal?,Elephant,Camel,Giraffe,Moose,C
+2,Which country contains the city of Barcelona?,Italy,Portugal,Spain,France,C
+2,What is the smallest prime number?,Zero,One,Two,Three,C
+3,In which year did the Titanic sink?,1905,1912,1918,1925,B
+3,Who painted the Mona Lisa?,Monet,Picasso,Leonardo da Vinci,Van Gogh,C
+3,What is the capital of Canada?,Toronto,Vancouver,Ottawa,Montreal,C
+3,Which element has the chemical symbol Fe?,Fluorine,Iron,Gold,Lead,B
+3,Which planet is the largest in our solar system?,Earth,Saturn,Jupiter,Uranus,C
+3,How many players are on the pitch for one football team?,Nine,Ten,Eleven,Twelve,C
+3,Which organ pumps blood through the human body?,Liver,Lungs,Heart,Kidney,C
+3,Which country hosted the 2016 Summer Olympics?,Japan,Brazil,China,Greece,B
+3,What is the square root of 144?,10,11,12,14,C
+3,Which continent is the Sahara Desert in?,Asia,Africa,Australia,Europe,B
+4,In which year did the Berlin Wall fall?,1985,1987,1989,1991,C
+4,Who composed The Four Seasons?,Mozart,Bach,Vivaldi,Handel,C
+4,Which scientist developed the theory of general relativity?,Newton,Einstein,Galileo,Faraday,B
+4,What is the capital of New Zealand?,Auckland,Wellington,Christchurch,Hamilton,B
+4,Which blood cells primarily carry oxygen?,White blood cells,Platelets,Red blood cells,Plasma,C
+4,Which author wrote 1984?,George Orwell,Aldous Huxley,Jules Verne,H G Wells,A
+4,What is the largest internal organ in the human body?,Heart,Liver,Brain,Stomach,B
+4,Which country is home to Machu Picchu?,Chile,Peru,Bolivia,Ecuador,B
+4,What is the SI unit of force?,Joule,Watt,Newton,Pascal,C
+4,Which strait separates Spain from Morocco?,Bosporus,Strait of Gibraltar,Strait of Dover,Bering Strait,B
+5,What is the SI unit of electrical capacitance?,Henry,Farad,Tesla,Weber,B
+5,Which mathematician is associated with the first widely known algorithm for calculating pi using polygons?,Archimedes,Euclid,Fermat,Pascal,A
+5,Which moon is the largest in the solar system?,Titan,Ganymede,Europa,Callisto,B
+5,Which treaty formally ended the state of war between Germany and the Allied Powers after World War I?,Treaty of Utrecht,Treaty of Versailles,Treaty of Paris 1763,Treaty of Tordesillas,B
+5,Which scientist discovered penicillin?,Louis Pasteur,Alexander Fleming,Robert Koch,Edward Jenner,B
+5,What is the capital of Mongolia?,Astana,Ulaanbaatar,Bishkek,Tashkent,B
+5,Which language has the most native speakers worldwide?,English,Spanish,Mandarin Chinese,Hindi,C
+5,Which part of the brain is especially important for balance and coordination?,Cerebellum,Medulla,Hypothalamus,Amygdala,A
+5,What is the approximate speed of light in vacuum?,30000 km/s,300000 km/s,3000000 km/s,3000 km/s,B
+5,Which element has atomic number 6?,Nitrogen,Oxygen,Carbon,Boron,C
+6,Which scientist formulated the three laws of planetary motion?,Galileo,Kepler,Newton,Copernicus,B
+6,What is the capital of Bhutan?,Kathmandu,Thimphu,Dhaka,Colombo,B
+6,Which composer wrote the opera The Magic Flute?,Beethoven,Mozart,Wagner,Verdi,B
+6,Which element has the chemical symbol W?,Tungsten,Tin,Titanium,Tellurium,A
+6,Which year saw the first successful powered flight by the Wright brothers?,1899,1903,1908,1912,B
+6,Which novel begins with the line Call me Ishmael?,The Odyssey,Moby-Dick,Treasure Island,The Old Man and the Sea,B
+6,What is the name of the deepest known point in Earth's oceans?,Puerto Rico Trench,Challenger Deep,Java Trench,Molloy Deep,B
+6,Which physicist proposed the uncertainty principle?,Schrodinger,Heisenberg,Bohr,Dirac,B
+6,Which city was formerly known as Constantinople?,Athens,Istanbul,Ankara,Izmir,B
+6,Which vitamin is also known as ascorbic acid?,Vitamin A,Vitamin B12,Vitamin C,Vitamin D,C
+7,Which mathematician proved Fermat's Last Theorem?,Andrew Wiles,Alan Turing,John Nash,David Hilbert,A
+7,Which element was named after the Greek word for green?,Chlorine,Iodine,Bromine,Argon,A
+7,Who wrote the novel The Master and Margarita?,Tolstoy,Bulgakov,Dostoevsky,Chekhov,B
+7,Which planet has the moon Triton?,Uranus,Saturn,Neptune,Jupiter,C
+7,What is the capital of Eritrea?,Asmara,Addis Ababa,Djibouti,Khartoum,A
+7,Which treaty divided newly claimed lands outside Europe between Spain and Portugal in 1494?,Treaty of Tordesillas,Treaty of Westphalia,Treaty of Lisbon,Treaty of Ghent,A
+7,Which scientist introduced the term quark in particle physics?,Murray Gell-Mann,Richard Feynman,Enrico Fermi,Paul Dirac,A
+7,Which artist painted The Garden of Earthly Delights?,Hieronymus Bosch,Pieter Bruegel,Jan van Eyck,Albrecht Durer,A
+7,Which unit is used to measure magnetic flux?,Tesla,Weber,Henry,Farad,B
+7,Which Greek mathematician wrote the Elements?,Archimedes,Euclid,Pythagoras,Eratosthenes,B
+8,Which mathematician developed the concept of transfinite numbers?,Cantor,Gauss,Riemann,Noether,A
+8,What is the capital of Palau?,Koror,Ngerulmud,Majuro,Honiara,B
+8,Which isotope is used as the standard for defining the atomic mass unit?,Carbon-12,Carbon-14,Uranium-238,Hydrogen-1,A
+8,Who composed the opera Wozzeck?,Alban Berg,Arnold Schoenberg,Anton Webern,Richard Strauss,A
+8,Which scientist identified the neutron in 1932?,Ernest Rutherford,James Chadwick,Niels Bohr,Max Planck,B
+8,Which writer created the fictional detective Father Brown?,Arthur Conan Doyle,G K Chesterton,Agatha Christie,Dorothy Sayers,B
+8,Which sea lies between the Arabian Peninsula and northeast Africa?,Black Sea,Red Sea,Caspian Sea,Adriatic Sea,B
+8,What is the name of the boundary between Earth's crust and mantle?,Gutenberg discontinuity,Mohorovicic discontinuity,Lehmann discontinuity,Curie boundary,B
+8,Which mathematician is associated with the incompleteness theorems?,Kurt Godel,Emmy Noether,Henri Poincare,David Hilbert,A
+8,Which country has the ancient city of Merv?,Uzbekistan,Turkmenistan,Tajikistan,Kazakhstan,B
+9,Which physicist first proposed the exclusion principle?,Pauli,Planck,Dirac,Born,A
+9,Which mathematician established the first rigorous proof that pi is irrational?,Lambert,Euler,Gauss,Legendre,A
+9,What is the capital of the Federated States of Micronesia?,Palikir,Suva,Port Vila,Apia,A
+9,Which enzyme joins DNA fragments during replication?,Helicase,Ligase,Primase,Topoisomerase,B
+9,Which author wrote The Man Without Qualities?,Robert Musil,Thomas Mann,Franz Kafka,Hermann Hesse,A
+9,Which astronomer discovered the first pulsars as a graduate student?,Vera Rubin,Jocelyn Bell Burnell,Annie Jump Cannon,Cecilia Payne-Gaposchkin,B
+9,Which composer wrote the orchestral work Metastaseis?,Iannis Xenakis,Gyorgy Ligeti,Pierre Boulez,Luciano Berio,A
+9,Which geological period immediately precedes the Jurassic?,Permian,Triassic,Cretaceous,Devonian,B
+9,Which mathematician introduced the notation f(x) for functions?,Euler,Leibniz,Newton,Lagrange,A
+9,Which chemical element has atomic number 72?,Hafnium,Tantalum,Zirconium,Rhenium,A
+10,Which mathematician proved the prime number theorem independently of Jacques Hadamard in 1896?,Charles Jean de la Vallee Poussin,Bernhard Riemann,Ernst Kummer,Joseph Bertrand,A
+10,Which physicist derived the equation predicting the existence of antimatter for electrons?,Paul Dirac,Werner Heisenberg,Erwin Schrodinger,Max Born,A
+10,Which ancient scholar estimated Earth's circumference using shadows at Syene and Alexandria?,Hipparchus,Eratosthenes,Ptolemy,Aristarchus,B
+10,Which author wrote the novel Auto-da-Fe?,Elias Canetti,Stefan Zweig,Robert Musil,Joseph Roth,A
+10,Which chemist discovered the element hafnium with Dirk Coster?,Niels Bohr,George de Hevesy,Charles Janet,Henry Moseley,B
+10,Which composer wrote the opera Saint Francois d'Assise?,Olivier Messiaen,Francis Poulenc,Henri Dutilleux,Arthur Honegger,A
+10,Which mathematician developed the theory of distributions often called generalized functions?,Laurent Schwartz,Jean Leray,Andre Weil,Alexander Grothendieck,A
+10,Which astronomical object was first identified as a quasar in 1963 by Maarten Schmidt?,3C 273,3C 48,Cygnus A,M87,A
+10,Which scientist coined the term ecology in 1866?,Ernst Haeckel,Alexander von Humboldt,Alfred Russel Wallace,Gregor Mendel,A
+10,Which philosopher wrote the Tractatus Logico-Philosophicus?,Bertrand Russell,Ludwig Wittgenstein,Gottlob Frege,Rudolf Carnap,B
